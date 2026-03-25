@@ -71,7 +71,7 @@ A humorous realization that:
 - 🎨 Tailwind CSS
 - 🎬 Framer Motion (for animations)
 - 🎵 HTML Audio API (for sound effects)
-- Typescript
+- 🚀 Typescript
 
 ---
 
